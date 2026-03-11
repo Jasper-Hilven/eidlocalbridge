@@ -1,0 +1,2 @@
+EidLocalBridge filter=lfs diff=lfs merge=lfs -text
+EidLocalBridge.exe filter=lfs diff=lfs merge=lfs -text
